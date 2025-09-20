@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "1_buzzers")(type "KiCad")(uri "/Users/kearymobley/Documents/kicad-tools/symbol-libraries/1_buzzers.kicad_sym")(options "")(descr ""))
+)
